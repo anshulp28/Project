@@ -1,0 +1,17 @@
+SENSOR RANGE VS. COLLISION RATE - ANALYSIS SUMMARY
+====================================================
+Trials: 300  (source: results.csv)
+
+Descriptive statistics (collisions per trial)
+----------------------------------------------------
+condition range    n    mean     std   min   max  median  goal %
+short       0.5  100   4.460   0.937     2     5     5.0   100.0
+medium      0.8  100   4.370   0.761     3     5     5.0   100.0
+long        1.2  100   4.510   0.559     3     5     5.0   100.0
+
+One-way ANOVA (collisions by sensor range)
+----------------------------------------------------
+F = 0.8535, p = 0.426944
+Result: not significant at alpha = 0.05.
+
+Tukey HSD not run (ANOVA p >= 0.05).

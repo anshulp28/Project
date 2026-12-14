@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+*.log
+data/pilot_*.csv
+figures/scratch_*.png
+*.egg-info/
